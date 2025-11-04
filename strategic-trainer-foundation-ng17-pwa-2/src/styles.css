@@ -1,0 +1,9 @@
+@import '@angular/material/prebuilt-themes/indigo-pink.css';
+html, body { height: 100%; }
+body { margin: 0; background: #0f1113; color: #e6e7e8; font-family: Roboto, Arial, sans-serif; }
+.app-shell { display: grid; grid-template-rows: auto 1fr; min-height: 100vh; }
+.container { padding: 16px; }
+.grid { display: grid; gap: 16px; }
+.card { background: #161819; color: #e6e7e8; border-radius: 10px; padding: 16px; border: 1px solid #262a2e; }
+.toolbar-title { font-weight: 600; }
+a[mat-button], button[mat-button], button[mat-flat-button], a[mat-stroked-button] { border-radius: 10px; }

@@ -1,0 +1,9 @@
+{
+  "name": "Strategic Trainer",
+  "short_name": "Trainer",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0f1113",
+  "theme_color": "#3f51b5",
+  "icons": []
+}
